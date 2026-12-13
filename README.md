@@ -24,21 +24,23 @@
 
 ## 下载
 
-两条通道，同一个安装包，SHA256 一致：
+三条通道，同一个安装包，SHA256 一致：
 
 | 通道 | 地址 | 说明 |
 | --- | --- | --- |
 | 官网直连 | https://kantu.yaduoo.cn/download/AiKantu_Setup.zip | 国内最快，随版本更新 |
 | Gitee Release | https://gitee.com/yaduocn/kantu/releases/download/v0.1.0/AiKantu_Setup.zip | 国内备用存档 |
+| GitHub Release | https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup.zip | 海外与镜像站 |
 
 直链（复制到浏览器地址栏或下载工具即可）：
 
 ```
 https://kantu.yaduoo.cn/download/AiKantu_Setup.zip
 https://gitee.com/yaduocn/kantu/releases/download/v0.1.0/AiKantu_Setup.zip
+https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup.zip
 ```
 
-> Gitea、GitCode / AtomGit 上的是**代码镜像**，不放安装包；下载请走上面两条。
+> Gitea、GitCode / AtomGit 上的是**代码镜像**，不放安装包；下载请走上面三条。
 
 ### 校验安装包
 
