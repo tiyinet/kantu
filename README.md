@@ -4,6 +4,8 @@
 
 **A fast, offline, privacy-first image viewer for Windows 10/11.** Open almost anything — JPG, PNG, HEIC, WebP, GIF, PSD, RAW, DWG, PDF, comic archives — in about 0.2 seconds. Built-in OCR, batch convert, EXIF stripping, local photo gallery. No ads, no uploads, no bundled software.
 
+**[English product page](https://tiyinet.github.io/kantu/)** ｜ [官网](https://kantu.yaduoo.cn/) ｜ [下载](https://github.com/tiyinet/kantu/releases/latest)
+
 > 关键词 / Keywords：AI全能看图王、看图软件、看图软件哪个好、电脑看图软件、Windows看图软件、免费看图软件、无广告看图软件、图片查看器、照片查看器、看图工具、图片浏览软件、图片浏览器、ACDSee替代、ACDSee免费替代、IrfanView替代、Honeyview替代、XnView替代、FastStone替代、2345看图王替代、打开PSD文件、PSD预览、PSB文件、HEIC怎么打开、iPhone照片电脑打不开、RAW看图、CR2打开、DWG看图、CAD图纸查看、PDF看图、CBZ漫画阅读器、DICOM医学影像、FITS天文图像、WEBP怎么打开、APNG动图、图片转文字、离线OCR、截图识字、图片去位置信息、清除照片GPS、EXIF信息删除、图片批量改名、图片批量转格式、图片批量压缩、批量加水印、长图拼接、九宫格拼图、图片转PDF、文件夹打包、手机照片传到电脑、局域网传图、本地相册、照片按日期整理、本地图片搜索、image viewer、photo viewer、fast image viewer、lightweight image viewer、free image viewer、image viewer for Windows 11、PSD viewer、HEIC viewer、RAW viewer、DWG viewer、PDF viewer、comic reader CBZ、DICOM viewer、batch image converter、image resizer、image compressor、offline OCR、EXIF remover、GPS metadata remover、local photo gallery、LAN photo transfer、ACDSee alternative、IrfanView alternative、Honeyview alternative、privacy-focused、no ads、offline
 
 | 项 | 内容 |
@@ -41,6 +43,14 @@ https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup.zip
 ```
 
 > Gitea、GitCode / AtomGit 上的是**代码镜像**，不放安装包；下载请走上面三条。
+
+### 英文落地页
+
+GitHub Pages 上的英文产品页（118 格式矩阵、ACDSee / IrfanView / Honeyview / FastStone 同表对比、12 条 FAQ、结构化数据）：
+
+```
+https://tiyinet.github.io/kantu/
+```
 
 ### 校验安装包
 
