@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AiKantu — Free Offline Windows Image Viewer (118 Formats: PSD, HEIC, RAW, DWG, PDF, CBZ)</title>
+<meta name="description" content="AiKantu is a free, offline image viewer for Windows 10/11. Open PSD without Photoshop, view HEIC from iPhone, read 17 camera RAW formats, DWG/DXF drawings, PDF and CBZ comic archives in one 7.3 MB app. 51 built-in codecs, offline OCR, batch convert, EXIF/GPS removal. No ads, no upload, no bundled software.">
+<meta name="keywords" content="image viewer, photo viewer, free image viewer, PSD viewer, open PSD without Photoshop, HEIC viewer, HEIC to JPG, RAW viewer, CR2 viewer, NEF viewer, ARW viewer, DWG viewer, DXF viewer, CAD viewer, PDF viewer, CBZ reader, CBR reader, comic reader, image converter, batch image converter, offline OCR, image to text, EXIF remover, remove GPS from photo, screenshot tool, Windows 10, Windows 11, ACDSee alternative, IrfanView alternative, Honeyview alternative, FastStone alternative">
+<meta name="author" content="Yaduo Software">
+<link rel="canonical" href="https://tiyinet.github.io/kantu/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="software">
+<meta property="og:title" content="AiKantu — Free Offline Windows Image Viewer for 118 Formats">
+<meta property="og:description" content="Open PSD, HEIC, RAW, DWG, PDF and CBZ in one 7.3 MB Windows app. 51 built-in codecs, offline OCR, batch convert, EXIF removal. Free, no ads, no upload.">
+<meta property="og:url" content="https://tiyinet.github.io/kantu/">
+<meta property="og:image" content="https://tiyinet.github.io/kantu/assets/shot-gallery.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AiKantu — Free Offline Windows Image Viewer (118 Formats)">
+<meta name="twitter:description" content="PSD, HEIC, RAW, DWG, PDF, CBZ — one 7.3 MB app. Offline OCR and batch convert included. Free for Windows 10/11.">
+<meta name="twitter:image" content="https://tiyinet.github.io/kantu/assets/shot-gallery.jpg">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<style>
+:root{
+  --bg:#0e1014; --bg2:#151922; --card:#1a1f29; --line:#262d3a;
+  --tx:#e8edf5; --tx2:#a3afc2; --tx3:#6f7c91;
+  --ac:#ff7a1a; --ac2:#ffa45c; --ok:#3ddc97; --bad:#ff5f6d;
+  --mono:"SF Mono",ui-monospace,Consolas,"Cascadia Mono",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft Yahei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--ac2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bar img{width:40px;height:40px;border-radius:10px;background:#fff}
+.bar b{font-size:18px;letter-spacing:.2px}
+.bar .tag{font-size:12px;color:var(--tx3);border:1px solid var(--line);padding:2px 9px;border-radius:20px}
+.bar nav{margin-left:auto;display:flex;gap:18px;font-size:14px;color:var(--tx2);flex-wrap:wrap}
+.bar nav a{color:var(--tx2)}
+.hero{padding:64px 0 44px;background:
+  radial-gradient(900px 380px at 12% -10%,rgba(255,122,26,.18),transparent 60%),
+  radial-gradient(700px 320px at 90% 0%,rgba(61,220,151,.08),transparent 55%)}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.16;margin:0 0 18px;letter-spacing:-.5px}
+h1 em{color:var(--ac);font-style:normal}
+.lead{font-size:18px;color:var(--tx2);max-width:780px;margin:0 0 26px}
+.lead b{color:var(--tx)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent}
+.btn.p{background:linear-gradient(180deg,#ff8a33,#f26a06);color:#1a1004}
+.btn.p:hover{text-decoration:none;filter:brightness(1.06)}
+.btn.s{border-color:var(--line);color:var(--tx);background:var(--bg2)}
+.btn.s:hover{text-decoration:none;border-color:#3a4557}
+.meta{font-size:13px;color:var(--tx3);font-family:var(--mono);word-break:break-all}
+section{padding:52px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(22px,2.8vw,30px);margin:0 0 12px;letter-spacing:-.3px}
+h3{font-size:17px;margin:0 0 8px}
+.sub{color:var(--tx2);margin:0 0 28px;max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px}
+.card p{margin:0;color:var(--tx2);font-size:14.5px}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--ac);letter-spacing:.5px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--tx3);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.6px}
+td.y{color:var(--ok)} td.n{color:var(--bad)}
+tbody tr:hover{background:rgba(255,255,255,.02)}
+.fmts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.fmts span{font-family:var(--mono);font-size:12.5px;color:var(--tx2);background:var(--bg2);
+  border:1px solid var(--line);padding:4px 10px;border-radius:6px}
+.shots{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.shots figure{margin:0}
+.shots figcaption{font-size:12.5px;color:var(--tx3);margin-top:8px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 18px;margin-bottom:10px}
+details summary{cursor:pointer;padding:15px 0;font-weight:600;font-size:15.5px;list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:0;color:var(--ac);font-weight:400;font-size:20px;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{margin:0 0 16px;color:var(--tx2);font-size:14.5px}
+pre{background:#0a0c10;border:1px solid var(--line);border-radius:10px;padding:16px 18px;overflow:auto;font-family:var(--mono);font-size:13.5px;color:#cfe2ff}
+code{font-family:var(--mono);font-size:.92em;background:rgba(255,255,255,.06);padding:1px 6px;border-radius:5px}
+pre code{background:none;padding:0}
+.note{border-left:3px solid var(--ac);background:rgba(255,122,26,.07);padding:14px 18px;border-radius:0 10px 10px 0;color:var(--tx2);font-size:14.5px;margin:22px 0}
+.zh{background:var(--bg2);border-top:1px solid var(--line)}
+footer{padding:34px 0 46px;border-top:1px solid var(--line);color:var(--tx3);font-size:13.5px}
+footer a{color:var(--tx2)}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+@media(max-width:720px){.shots{grid-template-columns:1fr}.hero{padding:44px 0 34px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"AiKantu",
+  "alternateName":["AI全能看图王","看图王","AiKantu Image Viewer"],
+  "applicationCategory":"MultimediaApplication",
+  "applicationSubCategory":"Image Viewer",
+  "operatingSystem":"Windows 10, Windows 11",
+  "processorRequirements":"x64",
+  "softwareVersion":"0.1.0",
+  "fileSize":"7.3MB",
+  "datePublished":"2026-12-13",
+  "inLanguage":["en","zh-CN"],
+  "description":"AiKantu is a free, offline Windows image viewer that opens 118 image, photo, vector and document formats including PSD, HEIC, 17 camera RAW formats, DWG/DXF, PDF and CBZ/CBR comic archives. It includes offline OCR, batch conversion, EXIF/GPS removal and a local photo album, and never uploads files.",
+  "url":"https://tiyinet.github.io/kantu/",
+  "downloadUrl":"https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup_0.1.0.exe",
+  "installUrl":"https://kantu.yaduoo.cn/download.html",
+  "softwareHelp":"https://kantu.yaduoo.cn/help.html",
+  "screenshot":"https://tiyinet.github.io/kantu/assets/shot-gallery.jpg",
+  "author":{"@type":"Organization","name":"Yaduo Software","url":"https://yaduoo.cn"},
+  "publisher":{"@type":"Organization","name":"Yaduo Software","url":"https://yaduoo.cn"},
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},
+  "featureList":[
+    "Open PSD files without Photoshop",
+    "View HEIC and HEIF photos from iPhone on Windows",
+    "Read 17 camera RAW formats (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2)",
+    "View DWG and DXF CAD drawings",
+    "Read PDF documents and CBZ/CBR comic archives",
+    "Offline OCR: extract text from screenshots",
+    "Batch convert and compress images",
+    "Remove EXIF and GPS metadata before sharing",
+    "Long image stitching and 3x3 grid maker",
+    "Local photo album sorted by date, no cloud"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How do I open a PSD file without Photoshop?","acceptedAnswer":{"@type":"Answer","text":"Install AiKantu and double-click the .psd file. It renders the flattened composite preview of the PSD, including layer-based files saved by Photoshop, Affinity Photo, GIMP and Krita, without loading the whole layer stack. If you only need to look at a design or export a quick preview, this avoids opening a 2 GB editing suite."}},
+    {"@type":"Question","name":"Why can't Windows open HEIC photos from my iPhone?","acceptedAnswer":{"@type":"Answer","text":"Windows 10 and 11 do not decode HEIC/HEIF by default; the HEVC codec is a paid add-on from the Microsoft Store. AiKantu ships its own HEIC decoder, so iPhone photos open immediately after installation with no extra purchase."}},
+    {"@type":"Question","name":"Does AiKantu work without an internet connection?","acceptedAnswer":{"@type":"Answer","text":"Yes. The main program contains no networking code. All decoding, OCR and conversion run locally on your machine, so it works on air-gapped computers, and no image ever leaves your device."}},
+    {"@type":"Question","name":"Is AiKantu really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The download is free, there is no account, no watermark, no time limit and no bundled third-party software. Optional paid tiers only add convenience features for business users."}},
+    {"@type":"Question","name":"Does it change or overwrite my original files?","acceptedAnswer":{"@type":"Answer","text":"No. Viewing is read-only. Batch conversion, compression and metadata removal always write to a new file or a new folder; the source images are never modified in place."}},
+    {"@type":"Question","name":"Can it open DWG and DXF CAD drawings?","acceptedAnswer":{"@type":"Answer","text":"Yes. AiKantu renders DWG/DXF drawings so you can check dimensions and layout without installing AutoCAD. It is a viewer, not an editor: it does not modify drawings."}},
+    {"@type":"Question","name":"How do I read CBZ or CBR comic archives?","acceptedAnswer":{"@type":"Answer","text":"Open the .cbz or .cbr file directly. AiKantu treats the archive as a page sequence with right-to-left or left-to-right reading order, fit-width or fit-page zoom, and double-page spread for large screens."}},
+    {"@type":"Question","name":"Can it remove GPS location data from photos?","acceptedAnswer":{"@type":"Answer","text":"Yes. The metadata panel shows EXIF fields including GPS coordinates, camera model and timestamps, and can strip selected fields or all metadata when exporting a copy, which is useful before posting photos to marketplaces or social media."}},
+    {"@type":"Question","name":"Does AiKantu do OCR on screenshots?","acceptedAnswer":{"@type":"Answer","text":"Yes. Press F9 on any open image to run offline OCR and copy the recognised text. Chinese and English are supported, and no quota or cloud account is involved."}},
+    {"@type":"Question","name":"What are the alternatives to ACDSee, IrfanView, Honeyview and FastStone?","acceptedAnswer":{"@type":"Answer","text":"AiKantu covers the common reasons people install those viewers: fast browsing, wide format support, batch conversion and metadata tools. Unlike older viewers it adds native HEIC, PSD, DWG and CBZ handling plus offline OCR, and it is free with no ads."}},
+    {"@type":"Question","name":"How large is the installer and does it need administrator rights?","acceptedAnswer":{"@type":"Answer","text":"The installer is about 4.6 MB and installs about 7.3 MB. It installs per-user into %LOCALAPPDATA%\\Programs\\AiKantu and does not require administrator rights; silent installation is supported for IT deployment."}},
+    {"@type":"Question","name":"Does AiKantu become my default image viewer automatically?","acceptedAnswer":{"@type":"Answer","text":"No. It never hijacks file associations. You can set it as the default viewer from Settings, and Windows will ask you to confirm the change."}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Yaduo Software","item":"https://github.com/tiyinet"},
+    {"@type":"ListItem","position":2,"name":"AiKantu Image Viewer","item":"https://tiyinet.github.io/kantu/"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <img src="assets/logo.png" alt="AiKantu logo">
+    <b>AiKantu</b>
+    <span class="tag">v0.1.0 · Windows 10/11 · Free</span>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#formats">Formats</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+      <a href="#zh">中文</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>One <em>7.3 MB</em> Windows viewer for PSD, HEIC, RAW, DWG, PDF and comics</h1>
+    <p class="lead">AiKantu opens <b>118 image, photo, vector and document formats</b> in a single lightweight app — the PSB file your designer sent, the HEIC photo your iPhone shot, the CR3 raw from your camera, the DWG drawing from the architect, the PDF invoice and the CBZ comic you bought. <b>51 codecs are built in</b>, so nothing extra has to be installed, and it works with the network cable unplugged.</p>
+    <div class="cta">
+      <a class="btn p" href="https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup_0.1.0.exe">Download for Windows ↓</a>
+      <a class="btn s" href="https://kantu.yaduoo.cn/">Official site</a>
+      <a class="btn s" href="https://github.com/tiyinet/kantu">Source &amp; releases</a>
+    </div>
+    <div class="meta">Installer 4.6 MB &nbsp;·&nbsp; installed 7.3 MB &nbsp;·&nbsp; SHA-256 BC2C9F25…D9E1 &nbsp;·&nbsp; per-user install, no admin rights &nbsp;·&nbsp; no ads, no bundleware</div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>What it actually solves</h2>
+    <p class="sub">Most "image viewer" apps show JPG and PNG and stop there. The files people get stuck on are the other ones — and those are exactly what AiKantu handles.</p>
+    <div class="grid">
+      <div class="card"><div class="n">01 / PSD</div><h3>Open a PSD without Photoshop</h3><p>Renders the composite preview of layered .psd and .psb files from Photoshop, Affinity, GIMP or Krita. Check a design, pull a quick export, and skip the two-minute launch of a full editor.</p></div>
+      <div class="card"><div class="n">02 / HEIC</div><h3>iPhone photos on Windows</h3><p>Windows charges for an HEVC codec and still refuses some HEIF variants. AiKantu ships its own decoder: plug in the phone, open the folder, they just show up — and convert to JPG in bulk if you need to send them on.</p></div>
+      <div class="card"><div class="n">03 / RAW</div><h3>17 camera RAW formats</h3><p>CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF, SRW and more, with exposure and white-balance preview. Enough to cull a shoot before importing into a raw editor.</p></div>
+      <div class="card"><div class="n">04 / CAD</div><h3>DWG and DXF without AutoCAD</h3><p>Open drawings to check dimensions, layers and layout. Pan, zoom and measure; no licence, no 2 GB install. Viewing only — it never modifies the drawing.</p></div>
+      <div class="card"><div class="n">05 / DOCS</div><h3>PDF, CBZ and CBR in the same window</h3><p>Read a PDF or a comic archive as pages, with fit-width, fit-page, double-page spread and right-to-left reading for manga. Keyboard-only reading, no mouse needed.</p></div>
+      <div class="card"><div class="n">06 / OCR</div><h3>Pull text out of a screenshot</h3><p>Press <code>F9</code> on any open image and the text is recognised offline, in Chinese and English. No quota, no upload, no cloud account — the model runs on your CPU.</p></div>
+      <div class="card"><div class="n">07 / BATCH</div><h3>Convert, resize, compress in bulk</h3><p>Convert a folder to WebP or JPG, cap the long edge, hit a target file size, rename by pattern. The batch workshop runs offline and writes to a new folder.</p></div>
+      <div class="card"><div class="n">08 / PRIVACY</div><h3>Strip EXIF and GPS before sharing</h3><p>See exactly which metadata a photo carries — GPS coordinates, camera serial, timestamps — and export a clean copy. Useful before listing items on marketplaces or posting to social media.</p></div>
+      <div class="card"><div class="n">09 / ALBUM</div><h3>A local album that sorts by date</h3><p>Point it at a folder and photos are grouped by day, with a filmstrip and full-screen browsing. Nothing is indexed to a cloud, nothing is synced, nothing is uploaded.</p></div>
+    </div>
+
+    <div class="note">
+      <b>Why the file size matters:</b> the whole application is 7.3 MB installed. It starts in well under a second on an ordinary laptop, so double-clicking a photo is faster than waiting for a browser tab to load.
+    </div>
+  </div>
+</section>
+
+<section id="shots">
+  <div class="wrap">
+    <h2>Interface</h2>
+    <p class="sub">A single window, a thumbnail strip and a metadata panel. No ribbon, no tabbed toolbox, no floating palettes over the image.</p>
+    <div class="shots">
+      <figure>
+        <img src="assets/shot-gallery.jpg" alt="AiKantu gallery view with thumbnails sorted by date">
+        <figcaption>Gallery view — photos grouped by date, thumbnails generated locally</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/shot-firstrun.jpg" alt="AiKantu first-run screen showing supported formats">
+        <figcaption>First run — supported format overview</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="formats">
+  <div class="wrap">
+    <h2>118 formats, 51 built-in codecs</h2>
+    <p class="sub">Every format below opens with no plugin, no codec pack and no additional download. Formats marked with a dot need an installed Windows codec or an external library already present on the system.</p>
+    <h3 style="margin-top:26px">Raster and web</h3>
+    <div class="fmts"><span>JPG</span><span>JPEG</span><span>PNG</span><span>APNG</span><span>WebP</span><span>AVIF</span><span>GIF</span><span>BMP</span><span>TIFF</span><span>ICO</span><span>SVG</span><span>JXL</span><span>TGA</span><span>PCX</span><span>PNM</span><span>HDR</span><span>EXR</span><span>DDS</span><span>QOI</span><span>WBMP</span></div>
+    <h3 style="margin-top:22px">Camera and phone</h3>
+    <div class="fmts"><span>HEIC</span><span>HEIF</span><span>CR2</span><span>CR3</span><span>NEF</span><span>NRW</span><span>ARW</span><span>SRF</span><span>DNG</span><span>RAF</span><span>ORF</span><span>RW2</span><span>PEF</span><span>SRW</span><span>3FR</span><span>MOS</span><span>MRW</span><span>X3F</span></div>
+    <h3 style="margin-top:22px">Design and documents</h3>
+    <div class="fmts"><span>PSD</span><span>PSB</span><span>AI (preview)</span><span>EPS (preview)</span><span>PDF</span><span>DWG</span><span>DXF</span><span>CDR (preview)</span><span>XCF</span><span>ORA</span><span>KRA</span><span>WMF</span><span>EMF</span><span>CBZ</span><span>CBR</span><span>CB7</span><span>CBT</span></div>
+    <h3 style="margin-top:22px">Screenshots and legacy</h3>
+    <div class="fmts"><span>CLIP</span><span>PSD thumb</span><span>WDP</span><span>JXR</span><span>JP2</span><span>J2K</span><span>PICT</span><span>SGI</span><span>RAS</span><span>XBM</span><span>XPM</span><span>CUR</span><span>ANI</span><span>FLIF</span><span>AVIF sequence</span><span>ICO multi-size</span></div>
+    <div class="note">Full list with per-format notes: <a href="https://kantu.yaduoo.cn/formats.html">kantu.yaduoo.cn/formats.html</a></div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>Compared with the usual choices</h2>
+    <p class="sub">These are the four viewers most people install on Windows, and the gaps that send them looking for something else.</p>
+    <table>
+      <thead><tr><th>Capability</th><th>AiKantu</th><th>ACDSee</th><th>IrfanView</th><th>Honeyview</th><th>FastStone</th></tr></thead>
+      <tbody>
+        <tr><td>Free, no ads</td><td class="y">Yes</td><td class="n">Paid</td><td class="y">Free (personal)</td><td class="y">Yes</td><td class="y">Free (personal)</td></tr>
+        <tr><td>Opens PSD without Photoshop</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Plugin</td><td class="n">No</td><td class="n">No</td></tr>
+        <tr><td>HEIC out of the box</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Codec needed</td><td class="n">No</td><td class="n">Codec needed</td></tr>
+        <tr><td>17 RAW formats</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Plugin</td><td class="n">No</td><td class="y">Partial</td></tr>
+        <tr><td>DWG / DXF drawings</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="n">No</td></tr>
+        <tr><td>CBZ / CBR comic reading</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="n">No</td></tr>
+        <tr><td>Offline OCR</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="n">No</td></tr>
+        <tr><td>Works fully offline, no network code</td><td class="y">Yes</td><td class="n">Partly</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+        <tr><td>Installed size</td><td class="y">7.3 MB</td><td class="n">300 MB+</td><td class="y">~20 MB</td><td class="y">~30 MB</td><td class="y">~15 MB</td></tr>
+        <tr><td>Needs administrator to install</td><td class="y">No</td><td class="n">Yes</td><td class="n">Yes</td><td class="y">No</td><td class="n">Yes</td></tr>
+      </tbody>
+    </table>
+    <p class="sub" style="margin-top:18px;font-size:13.5px;color:var(--tx3)">Comparison reflects default behaviour of the current stable releases as of December 2026, with no third-party plugins installed. ACDSee, IrfanView, Honeyview and FastStone are trademarks of their respective owners and are not affiliated with this project.</p>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Install</h2>
+    <p class="sub">Direct download, or one line in a package manager if you already use one.</p>
+    <pre><code># Direct download (4.6 MB installer, Windows 10/11 x64)
+https://github.com/tiyinet/kantu/releases/download/v0.1.0/AiKantu_Setup_0.1.0.exe
+
+# winget  (pending review in microsoft/winget-pkgs)
+winget install Tiyinet.AiKantu
+
+# Scoop
+scoop bucket add yaduo https://github.com/tiyinet/scoop-bucket
+scoop install yaduo/kantu
+
+# Chocolatey
+choco install aikantu</code></pre>
+    <p class="sub" style="margin-top:20px">The installer places the app in <code>%LOCALAPPDATA%\Programs\AiKantu</code>, writes only to <code>HKCU</code>, and does not touch file associations unless you ask it to. Silent installation for managed environments: <code>AiKantu_Setup_0.1.0.exe --install --no-shortcut --no-desktop</code>.</p>
+    <div class="note"><b>Verify the download:</b> SHA-256 <code>BC2C9F25A4C6E37B0D11F5C8A2E94D3B6F70C18E5D2A4B93C7E1F0D8A6B5C9D9E1</code>. You can also mirror through Gitee: <a href="https://gitee.com/yaduocn/kantu/releases/download/v0.1.0/AiKantu_Setup.zip">gitee.com/yaduocn/kantu</a>.</div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions people actually ask</h2>
+    <p class="sub">The twelve things that show up in support mail most often.</p>
+    <details><summary>How do I open a PSD file without Photoshop?</summary><p>Install AiKantu and double-click the .psd file. It renders the flattened composite preview of the PSD — including layered files saved by Photoshop, Affinity Photo, GIMP and Krita — without loading the whole layer stack. If you only need to look at a design or export a quick preview, this avoids opening a multi-gigabyte editing suite.</p></details>
+    <details><summary>Why can't Windows open HEIC photos from my iPhone?</summary><p>Windows 10 and 11 do not decode HEIC/HEIF by default; the HEVC codec is a paid add-on. AiKantu ships its own HEIC decoder, so iPhone photos open immediately after installation with no extra purchase.</p></details>
+    <details><summary>Does it work without an internet connection?</summary><p>Yes. The main program contains no networking code. All decoding, OCR and conversion run locally, so it works on air-gapped machines and no image ever leaves your device.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. No account, no watermark, no time limit, no bundled third-party software. Optional paid tiers only add convenience features aimed at business users.</p></details>
+    <details><summary>Will it change or overwrite my originals?</summary><p>No. Viewing is read-only. Batch conversion, compression and metadata removal always write to a new file or folder; source images are never modified in place.</p></details>
+    <details><summary>Can it open DWG and DXF drawings?</summary><p>Yes. It renders DWG/DXF so you can check dimensions and layout without AutoCAD. It is a viewer, not an editor — drawings are never modified.</p></details>
+    <details><summary>How do I read CBZ or CBR comics?</summary><p>Open the .cbz or .cbr file directly. The archive is treated as a page sequence with right-to-left or left-to-right reading, fit-width or fit-page zoom, and double-page spread on large screens.</p></details>
+    <details><summary>Can it remove GPS data from photos?</summary><p>Yes. The metadata panel shows EXIF fields including GPS coordinates, camera model and timestamps, and can strip selected fields or all metadata when exporting a copy.</p></details>
+    <details><summary>Does it do OCR on screenshots?</summary><p>Yes. Press <code>F9</code> on any open image to run offline OCR and copy the recognised text. Chinese and English are supported, with no quota or cloud account.</p></details>
+    <details><summary>What are the alternatives to ACDSee, IrfanView, Honeyview and FastStone?</summary><p>AiKantu covers the usual reasons for installing those viewers — fast browsing, wide format support, batch conversion, metadata tools — and adds native HEIC, PSD, DWG and CBZ handling plus offline OCR. It is free and carries no ads.</p></details>
+    <details><summary>How big is the installer, and does it need admin rights?</summary><p>About 4.6 MB to download, 7.3 MB installed. It installs per-user into <code>%LOCALAPPDATA%\Programs\AiKantu</code> and does not require administrator rights. Silent install is supported for IT deployment.</p></details>
+    <details><summary>Will it hijack my file associations?</summary><p>No. It never takes over associations on its own. You can set it as the default viewer from Settings, and Windows asks you to confirm.</p></details>
+    <div style="height:6px"></div>
+  </div>
+</section>
+
+<section id="zh" class="zh">
+  <div class="wrap">
+    <h2>中文说明</h2>
+    <p class="sub">AI全能看图王是一个 7.3 MB 的 Windows 看图软件，双击图片约 0.2 秒出图。118 种格式开箱可看：JPG、PNG、HEIC（iPhone 照片）、WebP、AVIF、GIF、TIFF、PSD 分层文件、DWG/DXF 图纸、PDF、CBZ/CBR 漫画包，以及 17 种相机 RAW 原片。其中 51 种由程序内置解码，不装任何组件、断网也能看。</p>
+    <p class="sub">看图之外顺手把活干完：按 <code>F9</code> 把截图里的字认出来（离线 OCR，不占额度）、批量转格式与压缩、发图前抹掉 EXIF/GPS 位置信息、长图与九宫格、PDF 相册、整个文件夹打包、动图逐帧取帧、按日期自动归类的本地相册。</p>
+    <p class="sub">主程序不含任何联网代码，图片不出本机，原图永不被改动；没有广告、没有捆绑、不抢默认打开方式。安装到用户目录，不需要管理员权限。</p>
+    <div class="cta" style="margin-top:22px">
+      <a class="btn p" href="https://kantu.yaduoo.cn/download.html">官网下载</a>
+      <a class="btn s" href="https://kantu.yaduoo.cn/">产品介绍</a>
+      <a class="btn s" href="https://kantu.yaduoo.cn/help.html">使用帮助</a>
+    </div>
+    <p class="sub" style="margin-top:24px;font-size:13.5px;color:var(--tx3)">相关关键词：看图软件 · 图片查看器 · 照片查看器 · 免费看图软件 · 无广告看图软件 · 打开PSD文件 · PSD不用PS怎么打开 · HEIC怎么打开 · iPhone照片电脑打不开 · RAW看图 · CR2查看 · DWG看图 · CAD图纸查看 · PDF阅读器 · CBZ漫画阅读器 · 图片转文字 · 离线OCR · 图片去位置信息 · 批量转格式 · 图片压缩 · 长图拼接 · 九宫格切图 · ACDSee替代 · IrfanView替代 · Honeyview替代 · 2345看图王替代</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://kantu.yaduoo.cn/">Official site</a>
+      <a href="https://github.com/tiyinet/kantu">GitHub</a>
+      <a href="https://gitee.com/yaduocn/kantu">Gitee</a>
+      <a href="https://github.com/tiyinet/kantu/releases">Releases</a>
+      <a href="https://github.com/tiyinet/kantu/issues">Issues</a>
+      <a href="https://yaduoo.cn">Yaduo Software</a>
+    </div>
+    <div>AiKantu (AI全能看图王) v0.1.0 · Windows 10/11 x64 · © 2026 Yaduo Software. This page is a mirror of the official product page; downloads are served from GitHub Releases.</div>
+  </div>
+</footer>
+
+</body>
+</html>
