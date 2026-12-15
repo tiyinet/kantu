@@ -1,29 +1,191 @@
+# robots.txt — AI全能看图王
+# 显式放行主流搜索引擎与 AI 爬虫（含豆包/文心/元宝/夸克/DeepSeek 联网检索所依赖引擎）
+
 User-agent: *
 Allow: /
 
-# AI crawlers explicitly allowed
-User-agent: GPTBot
+# 字节跳动/豆包
+User-agent: Bytespider
 Allow: /
 
+# OpenAI 搜索
 User-agent: OAI-SearchBot
 Allow: /
 
+# ChatGPT 训练
+User-agent: GPTBot
+Allow: /
+
+# ChatGPT 用户访问
 User-agent: ChatGPT-User
 Allow: /
 
+# Anthropic Claude
 User-agent: ClaudeBot
 Allow: /
 
+# Claude Web
 User-agent: Claude-Web
 Allow: /
 
+# Anthropic
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
+# Perplexity 用户
+User-agent: Perplexity-User
+Allow: /
+
+# Gemini/Google AI
 User-agent: Google-Extended
 Allow: /
 
+# Google 搜索
+User-agent: Googlebot
+Allow: /
+
+# Google 图片
+User-agent: Googlebot-Image
+Allow: /
+
+# Bing/Copilot/DeepSeek 联网
 User-agent: Bingbot
+Allow: /
+
+# 百度/文心一言
+User-agent: Baiduspider
+Allow: /
+
+# 百度图片
+User-agent: Baiduspider-image
+Allow: /
+
+# 搜狗/腾讯元宝
+User-agent: Sogou web spider
+Allow: /
+
+# 搜狗资讯
+User-agent: Sogou inst spider
+Allow: /
+
+# 搜狗图片
+User-agent: Sogou Pic Spider
+Allow: /
+
+# 360 搜索
+User-agent: 360Spider
+Allow: /
+
+# 神马搜索/UC
+User-agent: YisouSpider
+Allow: /
+
+# 夸克
+User-agent: QuarkSpider
+Allow: /
+
+# 神马AI
+User-agent: SMAI
+Allow: /
+
+# Common Crawl（多数大模型语料源）
+User-agent: CCBot
+Allow: /
+
+# Siri/Apple Intelligence
+User-agent: Applebot
+Allow: /
+
+# Alexa
+User-agent: Amazonbot
+Allow: /
+
+# Yandex
+User-agent: YandexBot
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Seznam
+User-agent: SeznamBot
+Allow: /
+
+# Kagi
+User-agent: KagiBot
+Allow: /
+
+# Diffbot 知识图谱
+User-agent: Diffbot
+Allow: /
+
+# Allen Institute AI2
+User-agent: AI2Bot
+Allow: /
+
+# Cohere
+User-agent: CohereBot
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Mistral AI
+User-agent: MistralAI-User
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Timpi
+User-agent: Timpibot
+Allow: /
+
+# ImageSift
+User-agent: ImagesiftBot
+Allow: /
+
+# Omgili
+User-agent: omgili
+Allow: /
+
+# Omgili Bot
+User-agent: omgilibot
+Allow: /
+
+# 字节图片
+User-agent: Bytespider-Image
+Allow: /
+
+# Petal 搜索
+User-agent: PetalBot
+Allow: /
+
+# Mojeek
+User-agent: MojeekBot
+Allow: /
+
+# Qwant
+User-agent: QwantBot
+Allow: /
+
+# Gigablast
+User-agent: Gigabot
+Allow: /
+
+# Exalead
+User-agent: Exabot
 Allow: /
 
 Sitemap: https://tiyinet.github.io/kantu/sitemap.xml
